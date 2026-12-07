@@ -1,6 +1,6 @@
 pkgbase = hypergate-bin
 	pkgdesc = Local-first runtime and gateway for MCP servers.
-	pkgver = 1.38.3
+	pkgver = 1.38.9
 	pkgrel = 1
 	url = https://hypergate.app
 	arch = x86_64
@@ -14,10 +14,10 @@ pkgbase = hypergate-bin
 	depends = libxdo3
 	options = !strip
 	options = !emptydirs
-	source = https://github.com/nekko-labs/hypergate/releases/download/v1.38.3/hypergate-1.38.3-linux-amd64.tar.gz
+	source = https://github.com/nekko-labs/hypergate/releases/download/v1.38.9/hypergate-1.38.9-linux-amd64.tar.gz
 	source = hypergate.desktop
 	source = hypergate.svg
-	sha512sums = 626c5d2a228c6ca43dd3af26da5aa5938c93dec13e161e76443fb1297e7998b9349b074a1447d8cce0247319e58f5d134be9ad285af99598986a31049e94d0f8
+	sha512sums = 12a837da1af860469e813b811f9a3628dc2aa1411f1e474c0c278e869aca2c5fa41581ef0b29bea6f3f946404d3fe23fc135d38f2f745d73e4e567a2a41a3c13
 	sha512sums = d8f504108098f6f966920508428689da2269d4851998c27bfc3751374ea77273fb4446647361e8b630c2a580cd47a8399469414221e36ba71e18149ae3d10b62
 	sha512sums = 687397a55de54566f75e37d21ecedb893087bdb080052a4ce0b1b3c9abe7142d133c716cb0b7fa24529854e8988b5e3aad59bf3d9fd5eb892c019b861e64f645
 
